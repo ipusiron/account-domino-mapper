@@ -1058,6 +1058,7 @@
     ['day088', 'https://ipusiron.github.io/pin-threat-simulator/'],
     ['day124', 'https://ipusiron.github.io/scatter-seeds/'],
     ['day125', 'https://ipusiron.github.io/overlay-qr-shares/'],
+    ['day130', 'https://ipusiron.github.io/sixteen-gate-lattice/'],
   ].map(([id, href]) => {
     const day = 'Day' + id.slice(3);
     return Object.freeze({ id, href, name: 'tool' + day, learn: 'lesson10' + day });

@@ -1258,7 +1258,7 @@ test('G: lesson 7 cites the study of 2023 in the words of the spec, and lesson 6
 test('G: lesson 10: each related tool says what it teaches in its own words, and the two paper tools name their method', () => {
   for (const lang of ['ja', 'en']) {
     const learn = Object.keys(M[lang]).filter((k) => /^lesson10Day\d{3}$/.test(k)).map((k) => M[lang][k]);
-    assert.equal(learn.length, 8, lang);
+    assert.equal(learn.length, 9, lang);
     assert.equal(new Set(learn).size, learn.length, lang);
   }
   assert.deepEqual([M.ja.lesson10Day124, M.ja.lesson10Day125], ['紙の保管（秘密分散）', '紙の保管（視覚暗号）']);

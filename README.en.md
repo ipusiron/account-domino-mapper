@@ -348,6 +348,7 @@ The related tools are listed below (the same as lesson 10 in the help).
 | [Day088 PIN Threat Simulator](https://ipusiron.github.io/pin-threat-simulator/) | Device locks (PINs) |
 | [Day124 Scatter Seeds](https://ipusiron.github.io/scatter-seeds/) | Keeping paper codes (secret sharing) |
 | [Day125 Overlay QR Shares](https://ipusiron.github.io/overlay-qr-shares/) | Keeping paper codes (visual cryptography) |
+| [Day130 Sixteen Gate Lattice](https://ipusiron.github.io/sixteen-gate-lattice/) | The strictness of AND and OR (logical operations) |
 
 The checkup features of password managers and the security checkups of individual services are good at checking accounts one by one. This teaching aid does not replace them; it is an aid for seeing how accounts are connected.
 

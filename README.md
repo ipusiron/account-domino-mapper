@@ -385,6 +385,7 @@ Day083 Intrusion Path Mapperでも、アカウントをノードにして「メ�
 | [Day088 PIN Threat Simulator](https://ipusiron.github.io/pin-threat-simulator/) | 端末のロック（PIN） |
 | [Day124 Scatter Seeds](https://ipusiron.github.io/scatter-seeds/) | 紙の保管（秘密分散） |
 | [Day125 Overlay QR Shares](https://ipusiron.github.io/overlay-qr-shares/) | 紙の保管（視覚暗号） |
+| [Day130 Sixteen Gate Lattice](https://ipusiron.github.io/sixteen-gate-lattice/) | 「かつ」と「または」の厳しさ（論理演算） |
 
 パスワード管理ソフトの点検機能や各社のセキュリティ診断は、1件ずつの点検を得意とします。この教材はそれを置き換えるものではなく、アカウントのつながりを見るための補助です。
 

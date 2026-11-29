@@ -1297,7 +1297,8 @@ test('F: lesson 10 and the sources: the related tools and their pages, the sourc
     ['Day064 PatternLock Security Trainer', 'https://ipusiron.github.io/patternlock-security-trainer/'],
     ['Day088 PIN Threat Simulator', 'https://ipusiron.github.io/pin-threat-simulator/'],
     ['Day124 Scatter Seeds', 'https://ipusiron.github.io/scatter-seeds/'],
-    ['Day125 Overlay QR Shares', 'https://ipusiron.github.io/overlay-qr-shares/']];
+    ['Day125 Overlay QR Shares', 'https://ipusiron.github.io/overlay-qr-shares/'],
+    ['Day130 Sixteen Gate Lattice', 'https://ipusiron.github.io/sixteen-gate-lattice/']];
   for (const lang of ['ja', 'en']) {
     const table = lessonTable('tools', lang);
     assert.deepEqual(table.rows.map((row) => [row[0].text, row[0].href]), TOOLS, lang);
