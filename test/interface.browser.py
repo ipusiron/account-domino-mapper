@@ -3184,7 +3184,8 @@ RELATED_TOOLS = (("Day083 Intrusion Path Mapper", "https://ipusiron.github.io/in
                  ("Day064 PatternLock Security Trainer", "https://ipusiron.github.io/patternlock-security-trainer/"),
                  ("Day088 PIN Threat Simulator", "https://ipusiron.github.io/pin-threat-simulator/"),
                  ("Day124 Scatter Seeds", "https://ipusiron.github.io/scatter-seeds/"),
-                 ("Day125 Overlay QR Shares", "https://ipusiron.github.io/overlay-qr-shares/"))
+                 ("Day125 Overlay QR Shares", "https://ipusiron.github.io/overlay-qr-shares/"),
+                 ("Day130 Sixteen Gate Lattice", "https://ipusiron.github.io/sixteen-gate-lattice/"))
 LESSON_WORDS = {
     "ja": {"step": "段{step}", "fell": "段2で倒れる。開けた入口：登録メールで再設定", "stands": "倒れない", "falls": "倒れる", "none": "なし",
            "list": "・", "and": "と", "combos": "、", "noReplace": "付け替える先はない", "mail": {"mailA": "メールA", "mailB": "メールB"},
