@@ -1303,6 +1303,14 @@
     playTimer = null;
     state.playing = false;
   }
+  function stopBackgroundPlay() {
+    if (!state.playing) return;
+    stopPlaying();
+    renderSteps(lastStep());
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopBackgroundPlay();
+  });
   function finishPlaying() {
     stopPlaying();
     render();
@@ -1715,6 +1723,7 @@
   // The help opens where it was left (the lessons opened stay open); only after the language changed does it open at the top
   let helpLanguage = null;
   $('help').addEventListener('click', () => {
+    stopBackgroundPlay();
     if (lessonsLanguage !== state.language) buildLessons();
     $('help-dialog').showModal();
     if (helpLanguage !== state.language) $('help-dialog').querySelector('.help-body').scrollTop = 0;

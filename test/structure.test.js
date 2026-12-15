@@ -493,3 +493,25 @@ test('The short introduction precedes a closed full explanation, with the step d
     assert.ok(lead.includes(lang === 'ja' ? '倒れる' : 'fall'));
   }
 });
+
+test('H: reading help or leaving the page stops the timer without moving to a different step', () => {
+  const app = read('app.js');
+  assert.match(app, /\$\('help'\)\.addEventListener\('click', \(\) => \{\s*stopBackgroundPlay\(\);/);
+  const state = { step: 1, playing: true };
+  let listener, cleared = 0, updates = 0;
+  const context = {
+    state, playTimer: 12, lastStep: () => 3,
+    clearTimeout(timer) { assert.equal(timer, 12); cleared++; },
+    renderSteps() { updates++; },
+    document: { hidden: false, addEventListener(name, fn) { if (name === 'visibilitychange') listener = fn; } }
+  };
+  require('node:vm').runInNewContext(app.slice(app.indexOf('function stopPlaying()'), app.indexOf('function finishPlaying()')), context);
+  listener();
+  assert.equal(state.playing, true);
+  context.document.hidden = true;
+  listener();
+  listener();
+  assert.deepEqual(state, { step: 1, playing: false });
+  assert.equal(cleared, 1);
+  assert.equal(updates, 1);
+});
